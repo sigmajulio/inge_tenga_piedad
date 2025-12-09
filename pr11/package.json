@@ -1,0 +1,13 @@
+{
+  "name": "pr11",
+  "version": "1.0.0",
+  "description": "",
+  "main": "calificacion_a_letra.js",
+ "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
